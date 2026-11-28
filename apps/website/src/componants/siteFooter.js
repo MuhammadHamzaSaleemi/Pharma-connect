@@ -34,7 +34,7 @@ const FOOTER_COLUMNS = [
 
 export default function SiteFooter() {
   return (
-    <footer className="w-full bg-surface border-t border-border-subtle">
+    <footer className="w-full bg-surface-container-low/40 border-t border-border-subtle">
       <Container className="py-space-3xl">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl">
           <div>
@@ -81,7 +81,7 @@ export default function SiteFooter() {
                   <li key={l.label}>
                     <Link
                       href={l.href}
-                      className="text-sm text-on-surface-variant hover:text-primary transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+                      className="inline-block text-sm text-on-surface-variant hover:text-primary hover:translate-x-0.5 transition-[color,transform] duration-200 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
                     >
                       {l.label}
                     </Link>

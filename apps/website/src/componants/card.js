@@ -20,8 +20,8 @@ export default function Card({
   className = "",
   ...rest
 }) {
-  const base = `bg-surface-card rounded-2xl border border-border-subtle shadow-sm hover:shadow-md transition-all ${
-    hoverLift ? "hover:-translate-y-1" : ""
+  const base = `bg-surface-card rounded-2xl border border-border-subtle shadow-card hover:shadow-card-hover transition-all duration-300 ease-out motion-reduce:transition-none ${
+    hoverLift ? "hover:-translate-y-1 hover:border-primary/25" : ""
   } ${PADDING[padding] ?? PADDING.md} ${className}`;
 
   if (href) {

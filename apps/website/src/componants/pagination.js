@@ -30,7 +30,7 @@ export default function Pagination({ page, totalPages, totalResults, onChange })
           type="button"
           disabled={page <= 1}
           onClick={() => onChange(Math.max(1, page - 1))}
-          className="w-9 h-9 flex items-center justify-center rounded-lg bg-surface-card border border-border-subtle text-on-surface-variant hover:bg-surface-container-low transition-colors disabled:opacity-40 disabled:pointer-events-none"
+          className="w-9 h-9 flex items-center justify-center rounded-xl bg-surface-card border border-border-subtle text-on-surface-variant hover:bg-surface-container-low hover:border-primary/30 transition-colors disabled:opacity-40 disabled:pointer-events-none"
           aria-label="Previous page"
         >
           <Icon name="chevron_left" className="text-[18px]" />
@@ -45,10 +45,10 @@ export default function Pagination({ page, totalPages, totalResults, onChange })
               key={p}
               type="button"
               onClick={() => onChange(p)}
-              className={`w-9 h-9 flex items-center justify-center rounded-lg font-bold transition-colors ${
+              className={`w-9 h-9 flex items-center justify-center rounded-xl font-bold transition-colors ${
                 p === page
-                  ? "bg-primary text-on-primary border-0"
-                  : "bg-surface-card border border-border-subtle text-on-surface-variant hover:bg-surface-container-low"
+                  ? "bg-primary text-on-primary border-0 shadow-button"
+                  : "bg-surface-card border border-border-subtle text-on-surface-variant hover:bg-surface-container-low hover:border-primary/30"
               }`}
             >
               {p}
@@ -59,7 +59,7 @@ export default function Pagination({ page, totalPages, totalResults, onChange })
           type="button"
           disabled={page >= totalPages}
           onClick={() => onChange(Math.min(totalPages, page + 1))}
-          className="w-9 h-9 flex items-center justify-center rounded-lg bg-surface-card border border-border-subtle text-on-surface-variant hover:bg-surface-container-low transition-colors disabled:opacity-40 disabled:pointer-events-none"
+          className="w-9 h-9 flex items-center justify-center rounded-xl bg-surface-card border border-border-subtle text-on-surface-variant hover:bg-surface-container-low hover:border-primary/30 transition-colors disabled:opacity-40 disabled:pointer-events-none"
           aria-label="Next page"
         >
           <Icon name="chevron_right" className="text-[18px]" />

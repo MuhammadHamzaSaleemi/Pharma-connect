@@ -9,7 +9,7 @@ export const SITE_DESCRIPTION =
     'Verified pharmacy jobs, internships, scholarships and career guides for pharmacists, Pharm-D graduates and students across Pakistan and abroad.';
 export const SOCIAL_LINKS = [
     'https://www.linkedin.com/company/pharmaconnect-pakistan/',
-    'https://www.instagram.com/pharmaconnect_pakistan/',
+    'https://www.instagram.com/pharma._.connect/',
     'https://www.facebook.com/pharmaconnectpakistan/',
 ];
 

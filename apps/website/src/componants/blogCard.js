@@ -25,13 +25,13 @@ export function estimateReadTime(html) {
 
 export default function BlogCard({ post }) {
   return (
-    <article className="bg-surface-card rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col border border-border-subtle">
+    <article className="group bg-surface-card rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 ease-out motion-reduce:transition-none flex flex-col border border-border-subtle">
       <div className="relative aspect-[1200/630] overflow-hidden">
         <Image
           height={630}
           width={1200}
           src={post.featuredImage || "/images/blog/01.webp"}
-          className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out motion-reduce:transition-none"
           alt={post.title}
           loading="lazy"
         />
@@ -59,7 +59,7 @@ export default function BlogCard({ post }) {
           <h3 className="text-lg font-bold m-0">
             <Link
               href={blogPath(post)}
-              className="text-lg font-bold text-navy-surface hover:text-primary transition-colors block"
+              className="text-lg font-bold leading-snug text-navy-surface hover:text-primary transition-colors line-clamp-2"
             >
               {post.title}
             </Link>
@@ -71,7 +71,7 @@ export default function BlogCard({ post }) {
           className="inline-flex items-center gap-1 text-sm text-primary hover:text-primary-container font-bold mt-space-md"
         >
           Read Now
-          <Icon name="arrow_forward" className="text-[16px]" />
+          <Icon name="arrow_forward" className="text-[16px] transition-transform group-hover:translate-x-0.5" />
         </Link>
       </div>
     </article>

@@ -17,7 +17,7 @@ export default function FeaturedBlogCard({ post, index = 0 }) {
   const label = index === 0 ? "Featured" : post.category || "Article";
 
   return (
-    <article className="flex flex-col bg-surface-card rounded-2xl border border-border-subtle shadow-sm hover:shadow-lg transition-all duration-200 overflow-hidden group">
+    <article className="flex flex-col bg-surface-card rounded-2xl border border-border-subtle shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 ease-out motion-reduce:transition-none overflow-hidden group">
       <div className="relative aspect-[1200/630] w-full overflow-hidden bg-surface-container-high">
         {post.featuredImage ? (
           <Image
@@ -70,7 +70,7 @@ export default function FeaturedBlogCard({ post, index = 0 }) {
           </Badge>
           <Link
             href={blogPath(post)}
-            className={`inline-flex items-center gap-1 px-space-md py-2 text-sm font-bold rounded-lg shadow-sm transition-colors shrink-0`}
+            className={`inline-flex items-center gap-1 px-space-md py-2 text-sm font-bold text-on-primary hover:text-on-primary rounded-lg shadow-sm transition-colors shrink-0 ${style.button}`}
           >
             Read Now
             <Icon name="arrow_forward" className="text-[16px]" />

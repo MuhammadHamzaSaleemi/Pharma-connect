@@ -19,14 +19,14 @@ export default function SectionHeading({
   return (
     <div className={`${centered ? "text-center mx-auto" : ""} ${className}`}>
       {eyebrow && (
-        <Badge tone={eyebrowTone} dot={false} className="mb-2">
+        <Badge tone={eyebrowTone} dot={false} className="mb-3">
           {eyebrow}
         </Badge>
       )}
-      <h2 className="text-3xl font-bold text-navy-surface">{title}</h2>
+      <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-navy-surface m-0">{title}</h2>
       {description && (
         <p
-          className={`text-sm text-on-surface-variant mt-1 ${
+          className={`text-sm sm:text-base text-on-surface-variant mt-3 mb-0 ${
             centered ? "mx-auto" : ""
           } ${descriptionClassName}`}
         >

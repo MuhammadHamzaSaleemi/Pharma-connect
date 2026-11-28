@@ -25,7 +25,8 @@ h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
     font-family: $font-family-base;
     line-height: 1.3;
     letter-spacing: -0.01em;
-    font-weight: 600 !important;
+    // A default, not !important: Tailwind weight classes (font-bold, font-extrabold) must win.
+    font-weight: 600;
 }
 h1, h2, .h1, .h2 {
     line-height: 1.2;
@@ -35,8 +36,16 @@ h1, h2, .h1, .h2 {
     line-height: 1.2;
 }
 ::selection {
-    background: lighten($dark, 5%);
-    color: $white;
+    background: rgba(0, 97, 148, 0.18);
+    color: inherit;
+}
+html {
+    scroll-padding-top: 6rem; // in-page anchors clear the fixed header
+}
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
 }
 a {
     text-decoration: none !important;

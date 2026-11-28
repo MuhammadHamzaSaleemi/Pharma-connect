@@ -846,25 +846,6 @@ $value in $colors {
 }
 
 /*********************************/
-/*         back to top            */
-/*===============================*/
-.back-to-top {
-    position: fixed;
-    z-index: 99;
-    bottom: 30px;
-    right: 30px;
-    display: none;
-    transition: all 0.5s ease;
-    height: 34px;
-    width: 34px;
-    line-height: 24px;
-    text-align: center;
-    background: $primary;
-    color: $white !important;
-    border: 2px solid darken($primary, 10%);
-}
-
-/*********************************/
 /*         back-to-home          */
 /*===============================*/
 .back-to-home {

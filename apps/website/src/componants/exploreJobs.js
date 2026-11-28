@@ -13,7 +13,7 @@ export default function ExploreJobs({ jobs = [] }) {
       <Container>
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-sm">
           <div>
-            <div className="flex items-center flex-wrap gap-2 mb-1">
+            <div className="flex items-center flex-wrap gap-2 mb-3">
               <Badge tone="primary" pulse>
                 Live Verified Openings
               </Badge>
@@ -21,8 +21,8 @@ export default function ExploreJobs({ jobs = [] }) {
                 Showing {jobs.length} Roles
               </Badge>
             </div>
-            <h2 className="text-3xl font-bold text-navy-surface">Explore Jobs</h2>
-            <p className="text-sm text-on-surface-variant mt-1">
+            <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-navy-surface m-0">Explore Jobs</h2>
+            <p className="text-sm sm:text-base text-on-surface-variant mt-3 mb-0 max-w-2xl">
               Roles from leading manufacturers, hospitals, and retail networks
               across Karachi, Lahore, Islamabad and beyond.
             </p>

@@ -39,7 +39,7 @@ export default function JobCard({ job, index }) {
   const style = JOB_CARD_STYLES[index % JOB_CARD_STYLES.length];
 
   return (
-    <div className="bg-surface-card rounded-2xl p-space-lg !shadow-sm hover:shadow-md hover:-translate-y-1 transition-all flex flex-col justify-between !border border-border-subtle hover:border-primary/30 group">
+    <div className="bg-surface-card rounded-2xl p-space-lg !shadow-card hover:!shadow-card-hover hover:-translate-y-1 transition-all duration-300 ease-out motion-reduce:transition-none flex flex-col justify-between !border border-border-subtle hover:border-primary/30 group">
       <div>
         <div className="flex items-start justify-between gap-space-xs mb-space-md">
           <div className="flex items-center gap-space-sm min-w-0">
@@ -73,7 +73,7 @@ export default function JobCard({ job, index }) {
           )}
         </div>
 
-        <h3 className="text-sm text-navy-surface font-bold leading-snug line-clamp-2 mb-space-xs">
+        <h3 className="text-base text-navy-surface font-bold leading-snug line-clamp-2 mb-space-xs">
           <Link href={jobPath(job)} className="text-inherit no-underline hover:text-primary transition-colors">
             {job.title}
           </Link>
@@ -97,7 +97,7 @@ export default function JobCard({ job, index }) {
         </div>
       </div>
 
-      <div className="flex items-center justify-between ">
+      <div className="flex items-center justify-between pt-space-sm border-t border-border-subtle/70">
         <Badge tone="verified" dot={false} uppercase={false}>
           <Icon name="verified" className="text-[14px]" />
           Verified Source
@@ -109,7 +109,7 @@ export default function JobCard({ job, index }) {
           className="inline-flex items-center gap-0.5 text-xs font-bold text-primary hover:text-primary-container rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
         >
           Details
-          <IoIosArrowForward size={14} />
+          <IoIosArrowForward size={14} className="transition-transform group-hover:translate-x-0.5" />
         </Link>
       </div>
     </div>

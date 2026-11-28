@@ -143,16 +143,16 @@ export default async function Home() {
           <div className="absolute top-1/2 -left-20 w-80 h-80 rounded-full bg-berry-accent/5 blur-3xl pointer-events-none" />
           <Container>
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
-              <div className="lg:col-span-7 flex flex-col gap-space-md z-10">
+              <div className="lg:col-span-7 flex flex-col gap-space-md z-10 motion-safe:animate-fade-up">
                 <Badge tone="primary" pulse className="w-fit shadow-sm">
                   Pakistan&apos;s Pharmacy Career Network
                 </Badge>
-                <h1 className="text-4xl sm:text-5xl font-extrabold text-navy-surface tracking-tight leading-[1.15]">
+                <h1 className="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-navy-surface tracking-tight leading-[1.1] m-0">
                   Discover Pharmacy{" "}
                   <span className="text-primary block">Opportunities</span> that
                   matter.
                 </h1>
-                <p className="text-base sm:text-lg text-on-surface-variant max-w-xl">
+                <p className="text-base sm:text-lg text-on-surface-variant max-w-xl m-0">
                   Jobs, scholarships, and internships for pharmacists,
                   technicians, and students across Pakistan and abroad.
                 </p>
@@ -162,7 +162,6 @@ export default async function Home() {
                     href="/jobs"
                     size="lg"
                     icon="search"
-                    className="shadow-lg shadow-primary/20 hover:scale-[1.02]"
                   >
                     Explore Jobs
                   </Button>
@@ -180,7 +179,7 @@ export default async function Home() {
                     <Link
                       key={q.label}
                       href={q.href}
-                      className="flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-card text-on-surface-variant font-semibold text-xs shadow-sm hover:bg-primary hover:text-on-primary border border-border-subtle/70 transition-all"
+                      className="flex items-center gap-1 px-space-sm py-1.5 rounded-full bg-surface-card text-on-surface-variant font-semibold text-xs shadow-card hover:bg-primary hover:text-on-primary hover:border-primary border border-border-subtle/70 transition-colors duration-200"
                     >
                       <Icon name={q.icon} className="text-[17px]" />
                       {q.label}
@@ -189,7 +188,7 @@ export default async function Home() {
                 </div>
               </div>
 
-              <div className="lg:col-span-5 relative flex justify-end items-end">
+              <div className="lg:col-span-5 relative flex justify-end items-end motion-safe:animate-fade-up [animation-delay:150ms]">
                 <div className="relative w-full max-w-[440px] aspect-square flex items-center justify-center">
                   <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-cyan-bright/15 via-surface-container to-berry-accent/15 -rotate-6 scale-105" />
                   <Image
@@ -253,11 +252,11 @@ export default async function Home() {
                   className="sm:p-space-lg text-left group flex flex-col items-start"
                 >
                   <div
-                    className={`w-12 h-12 rounded-xl flex items-center justify-center mb-space-md transition-colors ${CATEGORY_TONES[c.tone]}`}
+                    className={`w-12 h-12 rounded-xl flex items-center justify-center mb-space-md transition-[color,background-color,transform] duration-300 group-hover:scale-105 ${CATEGORY_TONES[c.tone]}`}
                   >
                     <Icon name={c.icon} className="text-[26px]" />
                   </div>
-                  <h3 className="text-base font-bold text-navy-surface group-hover:text-primary transition-colors">
+                  <h3 className="text-base font-bold text-navy-surface group-hover:text-primary transition-colors m-0">
                     {c.title}
                   </h3>
                   <span className="text-xs text-on-surface-variant mt-1">
@@ -287,7 +286,6 @@ export default async function Home() {
                 <Card
                   key={f.title}
                   padding="lg"
-                  hoverLift={false}
                   className="text-center flex flex-col items-center"
                 >
                   <div
@@ -298,7 +296,7 @@ export default async function Home() {
                   <h3 className="text-lg text-navy-surface font-bold mb-space-xs">
                     {f.title}
                   </h3>
-                  <p className="text-xs leading-relaxed text-on-surface-variant">
+                  <p className="text-sm leading-relaxed text-on-surface-variant m-0">
                     {f.desc}
                   </p>
                 </Card>
@@ -352,7 +350,7 @@ export default async function Home() {
                 <Badge tone="primary" className="w-fit">
                   About The Platform
                 </Badge>
-                <h2 className="text-3xl sm:text-4xl lg:text-5xl text-navy-surface font-bold leading-tight">
+                <h2 className="text-3xl sm:text-4xl lg:text-5xl text-navy-surface font-extrabold tracking-tight leading-tight m-0">
                   Pharmacy Job Platform. Find the right opportunity you deserve.
                 </h2>
                 <p className="text-base text-on-surface-variant leading-relaxed">
@@ -412,10 +410,10 @@ export default async function Home() {
               />
               <Link
                 href="/blogs"
-                className="inline-flex items-center gap-1 text-sm text-primary hover:text-primary-container font-bold shrink-0"
+                className="inline-flex items-center gap-1 text-sm text-primary hover:text-primary-container font-bold shrink-0 group"
               >
                 Browse All Articles
-                <Icon name="arrow_forward" className="text-[18px]" />
+                <Icon name="arrow_forward" className="text-[18px] group-hover:translate-x-0.5 transition-transform" />
               </Link>
             </div>
 
@@ -428,7 +426,7 @@ export default async function Home() {
         {/* NEWSLETTER BAND */}
         <section className="w-full pb-space-3xl bg-surface">
           <Container>
-            <div className="rounded-3xl bg-navy-deep text-on-primary p-space-2xl grid grid-cols-1 lg:grid-cols-2 gap-space-xl items-center">
+            <div className="rounded-3xl bg-navy-deep text-on-primary p-space-xl sm:p-space-2xl grid grid-cols-1 lg:grid-cols-2 gap-space-xl items-center">
               <div>
                 <Badge tone="dark">Join the PharmaConnect Community</Badge>
                 <h3 className="text-2xl sm:text-3xl font-bold mt-space-xs">

@@ -7,9 +7,9 @@ import Icon from "./msIcon";
 // <button> otherwise — same look, same focus/hover/disabled behavior.
 const VARIANTS = {
   primary:
-    "bg-primary hover:bg-primary-container text-on-primary shadow-sm hover:shadow-md border-0",
+    "bg-primary hover:bg-primary-container text-on-primary shadow-button hover:-translate-y-px border-0",
   secondary:
-    "bg-surface-card hover:bg-surface-container-low text-navy-surface border border-border-subtle shadow-sm",
+    "bg-surface-card hover:bg-surface-container-low hover:border-primary/30 text-navy-surface border border-border-subtle shadow-card",
   ghost: "text-primary hover:text-primary-container",
   dark: "bg-white/10 hover:bg-white/20 text-white border border-white/20",
   solidDark: "bg-verified-green hover:opacity-90 text-white",
@@ -34,7 +34,7 @@ export default function Button({
   children,
   ...rest
 }) {
-  const base = `inline-flex items-center justify-center font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none ${
+  const base = `inline-flex items-center justify-center font-semibold no-underline transition-all duration-200 ease-out active:translate-y-0 active:scale-[0.98] motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none ${
     fullWidth ? "w-full" : ""
   } ${SIZES[size] ?? SIZES.md} ${VARIANTS[variant] ?? VARIANTS.primary} ${className}`;
 
