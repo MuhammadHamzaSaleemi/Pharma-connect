@@ -233,15 +233,6 @@ export default function BlogDetail({ post, related = [] }) {
               <Button href="/contactus" variant="dark" fullWidth>
                 Contact Us
               </Button>
-              <Button
-                href="https://wa.me/923244296468"
-                target="_blank"
-                variant="solidDark"
-                icon="chat"
-                fullWidth
-              >
-                WhatsApp Us
-              </Button>
             </div>
           </div>
         </Container>

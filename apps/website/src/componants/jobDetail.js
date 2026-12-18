@@ -10,11 +10,6 @@ import { daysAgo } from "./jobCard";
 import { PROSE_CLASSES } from "./blogDetail";
 import { jobPath } from "../lib/site";
 
-function applyWhatsappHref(job) {
-  const text = `Hi PharmaConnect, I'd like to apply for "${job.title}" at ${job.company}.`;
-  return `https://wa.me/923244296468?text=${encodeURIComponent(text)}`;
-}
-
 function applyMailtoHref(job) {
   const subject = `Application: ${job.title} (${job.company})`;
   const body = `Hi PharmaConnect,\n\nI'd like to apply for the "${job.title}" role at ${job.company}. Please find my CV attached.\n\nThanks.`;

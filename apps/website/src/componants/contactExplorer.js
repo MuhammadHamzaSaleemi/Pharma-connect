@@ -78,7 +78,7 @@ const FAQS = [
   },
   {
     q: "How quickly will I hear back?",
-    a: "WhatsApp is the fastest way to reach us directly. For form submissions, our team reviews inquiries during regular business days.",
+    a: "Our team reviews inquiries sent through the form or by email during regular business days.",
   },
 ];
 
@@ -153,7 +153,7 @@ export default function ContactExplorer() {
               </span>
               <span className="flex items-center gap-1.5 text-primary text-sm font-semibold">
                 <Icon name="chat" className="text-[18px]" />
-                WhatsApp for Fastest Response
+                Updates on our WhatsApp Channel
               </span>
             </div>
           </div>
@@ -257,7 +257,7 @@ export default function ContactExplorer() {
                         name="phone"
                         type="tel"
                         required
-                        placeholder="+92 324 4296468"
+                        placeholder="+92 3XX XXXXXXX"
                         className="w-full bg-surface-container-low text-navy-surface rounded-lg border-none px-space-md py-space-xs text-sm placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/40"
                       />
                     </div>
@@ -414,26 +414,23 @@ export default function ContactExplorer() {
                 <div className="flex items-center gap-space-xs">
                   <span className="w-2 h-2 rounded-full bg-verified-green" />
                   <span className="text-xs font-bold uppercase tracking-wider text-verified-green">
-                    WhatsApp Official Hotline
+                    WhatsApp Channel
                   </span>
                 </div>
                 <div className="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-space-xs">
-                  <span className="text-xl font-bold text-navy-surface tracking-tight">
-                    +92 324 4296468
-                  </span>
                   <p className="text-sm text-on-surface-variant">
-                    The fastest way to reach our team for job dispatch,
-                    verification, or general queries.
+                    Follow our channel to get new jobs, scholarships, and
+                    internships as soon as they&apos;re posted.
                   </p>
                   <Button
-                    href="https://wa.me/923244296468"
+                    href="https://whatsapp.com/channel/0029Vb9X4WK5PO0tmbiMBi11"
                     target="_blank"
                     variant="solidDark"
                     icon="chat"
                     fullWidth
                     className="mt-1"
                   >
-                    Connect via WhatsApp
+                    Follow WhatsApp Channel
                   </Button>
                 </div>
 
@@ -529,12 +526,12 @@ export default function ContactExplorer() {
               </div>
             </div>
             <Button
-              href="https://wa.me/923244296468"
+              href="https://whatsapp.com/channel/0029Vb9X4WK5PO0tmbiMBi11"
               target="_blank"
               variant="primary"
               icon="chat"
             >
-              Direct WhatsApp Desk
+              Follow WhatsApp Channel
             </Button>
           </Card>
         </Container>

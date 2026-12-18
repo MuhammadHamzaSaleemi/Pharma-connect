@@ -9,7 +9,7 @@ import ContactExplorer from "../../componants/contactExplorer";
 
 export const metadata = pageMetadata({
   title: "Contact Us",
-  description: "Get in touch with PharmaConnect to share a pharmacy job opening, report a listing, or ask about careers. Reach us by email, WhatsApp or LinkedIn.",
+  description: "Get in touch with PharmaConnect to share a pharmacy job opening, report a listing, or ask about careers. Reach us by email or LinkedIn, or follow our WhatsApp channel.",
   path: "/contactus",
 });
 

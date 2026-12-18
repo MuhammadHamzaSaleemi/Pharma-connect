@@ -16,7 +16,7 @@ const SECTIONS = [
         <LegalSub>Information you provide directly</LegalSub>
         <LegalList
           items={[
-            <>Contact submissions — when you click the Contact Us button, your device&apos;s own email or WhatsApp app opens with our address pre-filled. Any name, email, message, or subject details you send are transmitted directly from your device to our inbox (info@pharmaconnect-pakistan.com) or WhatsApp Business number. We do not use a third-party form-processing service to collect or relay this information — it goes straight from you to us.</>,
+            <>Contact submissions — when you click the Contact Us button, your device&apos;s own email app opens with our address pre-filled. Any name, email, message, or subject details you send are transmitted directly from your device to our inbox (info@pharmaconnect-pakistan.com). We do not use a third-party form-processing service to collect or relay this information — it goes straight from you to us.</>,
             "Any information you send us (through the Contact page or by email) when reporting a job listing as suspicious or unverified",
           ]}
         />

@@ -321,7 +321,7 @@ export default function AboutUsPage() {
           </Container>
         </section>
 
-        {/* FOUNDERS */}
+        {/* FOUNDERS (hidden for now)
         <section className="w-full py-space-3xl bg-surface">
           <Container>
             <SectionHeading
@@ -370,6 +370,7 @@ export default function AboutUsPage() {
             </div>
           </Container>
         </section>
+        */}
 
         {/* FAQ */}
         <section className="w-full py-space-3xl bg-surface-container-low/40">
